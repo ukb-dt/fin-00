@@ -1,6 +1,6 @@
-What’s most cohesive — the thing that makes this entire page “snap” into a single system rather than a collection of clever parallels — is *this*:
+What’s most [cohesive](https://ukb-dt.github.io/g.1-28/) — the thing that makes this entire page “snap” into a single system rather than a collection of clever parallels — is *this*:
 
-### **The Pentad is not five ideas.
+### The Pentad is [not](https://ukb-dt.github.io/grokipedia/) five ideas.
 
 It’s one dynamical loop seen from five viewpoints.**
 
